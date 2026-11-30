@@ -1,0 +1,40 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { archivePath, briefs, briefDate, briefPath, issueLabel } from '../../utils/enterpriseBriefs';
+import '../../styles/enterprise-briefs.css';
+
+export function getStaticPaths() {
+  return briefs.map((brief, index) => ({
+    params: { slug: brief.slug }, props: { brief, previous: briefs[index + 1], next: briefs[index - 1] },
+  }));
+}
+const { brief, previous, next } = Astro.props;
+---
+<BaseLayout title={`${brief.title} | Enterprise Briefs`} description={brief.description} type="article" publishedTime={new Date(brief.date)} canonicalPath={brief.url}>
+  <article class="eb-reader">
+    <header>
+      <a class="eb-back" href={archivePath}>← Enterprise Briefs</a>
+      <p class="eb-meta">{issueLabel(brief)} <span>·</span> <time datetime={brief.date}>{briefDate(brief)}</time></p>
+      <h1>{brief.title}</h1>
+      <p class="eb-dek">{brief.description}</p>
+    </header>
+    <section class="eb-number" aria-label="The number">
+      <strong>{brief.number}</strong>
+      <div><p>{brief.label}</p><small set:html={brief.numberSource} /></div>
+    </section>
+    <figure class="eb-chart">
+      <figcaption>{brief.chartTitle}</figcaption>
+      <div class="eb-plot" set:html={brief.chart} />
+      <div class="eb-note" set:html={brief.chartNote} />
+    </figure>
+    <section class="eb-prose"><h2>What moved</h2><Fragment set:html={brief.body} /></section>
+    <section class="eb-action"><h2>One thing you can do</h2><Fragment set:html={brief.action} /></section>
+    <section class="eb-sources"><h2>Sources</h2><Fragment set:html={brief.sources} /></section>
+    <footer class="eb-credit"><Fragment set:html={brief.signature} /><a href={brief.url}>Originally published by The Enterprise</a></footer>
+    <nav class="eb-pagination" aria-label="More Enterprise Briefs">
+      {previous && <a href={briefPath(previous)}>← {issueLabel(previous)}</a>}
+      <a href={archivePath}>All Enterprise Briefs</a>
+      {next && <a href={briefPath(next)}>{issueLabel(next)} →</a>}
+    </nav>
+  </article>
+</BaseLayout>

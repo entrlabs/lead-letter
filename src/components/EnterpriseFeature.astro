@@ -1,0 +1,17 @@
+---
+import { briefDate, briefPath, issueLabel, type EnterpriseBrief } from '../utils/enterpriseBriefs';
+
+interface Props { brief: EnterpriseBrief; }
+const { brief } = Astro.props;
+---
+<a class="eb-feature" href={briefPath(brief)} aria-label={`Read ${brief.issue}: ${brief.title}`}>
+  <div class="eb-feature-copy">
+    <p class="eb-meta">{issueLabel(brief)} <span>·</span> <time datetime={brief.date}>{briefDate(brief)}</time></p>
+    <strong class="eb-feature-title">{brief.title}</strong>
+    <span class="eb-read">Read the brief →</span>
+  </div>
+  <div class="eb-stat">
+    <strong>{brief.number}</strong>
+    <span>{brief.label}</span>
+  </div>
+</a>
