@@ -80,5 +80,7 @@
   .eb-number { align-items: start; flex-direction: column; gap: .5rem; }
   .eb-reader { padding: 1.1rem; }
   .eb-plot { overflow-x: auto; }
-  .eb-plot svg { min-width: 29rem; }
+  .eb-plot svg text { font-size: 23px; }
+  .eb-plot:has(text.l ~ text.l ~ text.l ~ text.l ~ text.l) svg { min-width: 32rem; }
+  .eb-plot:has(text.l ~ text.l ~ text.l ~ text.l ~ text.l) svg text { font-size: 16px; }
 }
