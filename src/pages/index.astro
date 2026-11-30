@@ -97,10 +97,6 @@ const latestInsight = latest ? getSignalInsight(latest) : undefined;
 
   <DailyFieldNotesRail notes={recentFieldNotes} />
 
-  <FrameworksRail frameworks={recentFrameworks} />
-
-  {latest && latestInsight && <SignalInsightMap entry={latest} insight={latestInsight} />}
-
   <section class="daily-field-notes reveal" aria-labelledby="enterprise-heading">
     <div class="field-note-rail-head">
       <h2 id="enterprise-heading">Enterprise Briefs</h2>
@@ -108,6 +104,10 @@ const latestInsight = latest ? getSignalInsight(latest) : undefined;
     </div>
     <EnterpriseFeature brief={briefs[0]} />
   </section>
+
+  <FrameworksRail frameworks={recentFrameworks} />
+
+  {latest && latestInsight && <SignalInsightMap entry={latest} insight={latestInsight} />}
 
   <section class="home-lower reveal">
     <div class="from-archive">
