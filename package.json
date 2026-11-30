@@ -20,7 +20,10 @@
     "sendfox:monthly": "node scripts/sendfox-monthly-roundup.mjs"
   },
   "dependencies": {
-    "astro": "^4.16.0",
-    "@astrojs/rss": "^4.0.9"
+    "@astrojs/rss": "^4.0.9",
+    "@fontsource-variable/archivo": "^5.3.0",
+    "@fontsource-variable/cinzel": "^5.3.0",
+    "@fontsource/spectral": "^5.3.0",
+    "astro": "^4.16.0"
   }
 }

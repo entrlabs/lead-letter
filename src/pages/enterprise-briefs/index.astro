@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import EnterpriseFeature from '../../components/EnterpriseFeature.astro';
+import { briefs, issueLabel, briefPath, briefDate } from '../../utils/enterpriseBriefs';
+import '../../styles/enterprise-briefs.css';
+const [latest, ...earlier] = briefs;
+---
+<BaseLayout title="Enterprise Briefs | The Lead Letter" description="One number, one chart, and one thing you can do. Read the weekly briefs from The Enterprise.">
+  <section class="eb-archive">
+    <header class="eb-archive-head">
+      <h1>Enterprise Briefs</h1>
+      <p>One number. One chart. One thing you can do.</p>
+    </header>
+    <EnterpriseFeature brief={latest} />
+    {earlier.length > 0 && <section class="eb-earlier" aria-labelledby="earlier-heading">
+      <h2 id="earlier-heading">Earlier issues</h2>
+      <ul>{earlier.map(brief => <li><a href={briefPath(brief)}>
+        <div class="eb-row-meta"><strong>{issueLabel(brief)}</strong><time datetime={brief.date}>{briefDate(brief)}</time></div>
+        <span class="eb-row-title">{brief.title}</span><span class="eb-row-arrow" aria-hidden="true">→</span>
+      </a></li>)}</ul>
+    </section>}
+  </section>
+</BaseLayout>

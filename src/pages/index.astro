@@ -5,6 +5,9 @@ import SendFoxForm from '../components/SendFoxForm.astro';
 import HYOHCompass from '../components/HYOHCompass.astro';
 import DailyFieldNotesRail from '../components/DailyFieldNotesRail.astro';
 import FrameworksRail from '../components/FrameworksRail.astro';
+import EnterpriseFeature from '../components/EnterpriseFeature.astro';
+import { archivePath, briefs } from '../utils/enterpriseBriefs';
+import '../styles/enterprise-briefs.css';
 import PublicationNav from '../components/PublicationNav.astro';
 import SignalInsightMap from '../components/SignalInsightMap.astro';
 import { formatDate, formatIssue, formatLetterTitle } from '../utils/format';
@@ -97,6 +100,14 @@ const latestInsight = latest ? getSignalInsight(latest) : undefined;
   <FrameworksRail frameworks={recentFrameworks} />
 
   {latest && latestInsight && <SignalInsightMap entry={latest} insight={latestInsight} />}
+
+  <section class="daily-field-notes reveal" aria-labelledby="enterprise-heading">
+    <div class="field-note-rail-head">
+      <h2 id="enterprise-heading">Enterprise Briefs</h2>
+      <a class="field-note-archive-link" href={archivePath}>View all Enterprise Briefs</a>
+    </div>
+    <EnterpriseFeature brief={briefs[0]} />
+  </section>
 
   <section class="home-lower reveal">
     <div class="from-archive">
