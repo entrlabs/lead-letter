@@ -1,6 +1,11 @@
 name: Sync Enterprise Briefs
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/sync-enterprise-briefs.py'
+      - '.github/workflows/sync-enterprise-briefs.yml'
   schedule:
     - cron: '7,22,37,52 * * * *'
     - cron: '42 4 * * *'
