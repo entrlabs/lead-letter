@@ -46,7 +46,7 @@ Try reading the watch from the second front desk. The person there needs the loc
 
 ## Reading Room
 
-**Paper:** Jeannette Sutton, Laura Fischer, Michele M. Wood, “Tornado Warning Guidance and Graphics: Implications of the Inclusion of Protective Action Information on Perceptions and Efficacy,” *Weather, Climate, and Society*. [DOI](https://doi.org/10.1175/wcas-d-21-0097.1).
+**Paper:** Jeannette Sutton, Laura Fischer, Michele M. Wood (2021), “Tornado Warning Guidance and Graphics: Implications of the Inclusion of Protective Action Information on Perceptions and Efficacy,” *Weather, Climate, and Society*. [DOI](https://doi.org/10.1175/wcas-d-21-0097.1).
 
 Based on the abstract, Jeannette Sutton and colleagues tested how people understood tornado warnings. Participants who received guidance about protective action reported that they understood the message better and felt better able to decide what to do. The experiment does not establish how people behaved during a real storm. It also studied warnings, while the December 5 notice was a watch. Use the study to test the wording of a practice message. Ask readers to explain its meaning and identify the next official instruction they would seek.
 
