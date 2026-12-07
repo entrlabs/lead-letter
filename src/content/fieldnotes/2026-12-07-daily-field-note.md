@@ -46,7 +46,7 @@ The total shows growth across the group. It cannot tell this supplier whether a 
 
 ## Reading Room
 
-**Paper:** Robert Libby, Timothy Brown, “Financial Statement Disaggregation Decisions and Auditors' Tolerance for Misstatement,” *The Accounting Review*. [DOI](https://doi.org/10.2308/accr-50332).
+**Paper:** Robert Libby, Timothy Brown (2013, published online in 2012), “Financial Statement Disaggregation Decisions and Auditors' Tolerance for Misstatement,” *The Accounting Review*. [DOI](https://doi.org/10.2308/accr-50332).
 
 Based on the abstract, Robert Libby and Timothy Brown asked experienced auditors to judge errors in financial statements. Auditors requested corrections for smaller errors when figures were broken out. The effect was weaker when the detail appeared in the notes. The experiment does not tell us how suppliers respond to an industry sales report. It offers a useful question about presentation. Try showing a team the overall sales figure first, then the number of companies whose sales rose. Ask which question the second figure answers and which customer forecast remains open.
 
