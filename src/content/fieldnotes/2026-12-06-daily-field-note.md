@@ -46,7 +46,7 @@ The log cannot establish how many separate storms hit each town or which familie
 
 ## Reading Room
 
-**Paper:** Răzvan Pîrloagă, Dragoş Ene, Bogdan Antonescu, “Population Bias on Tornado Reports in Europe,” *Applied Sciences*. [DOI](https://doi.org/10.3390/app112311485).
+**Paper:** Răzvan Pîrloagă, Dragoş Ene, Bogdan Antonescu (2021), “Population Bias on Tornado Reports in Europe,” *Applied Sciences*. [DOI](https://doi.org/10.3390/app112311485).
 
 Based on the abstract, Răzvan Pîrloagă and colleagues compared European tornado observations with population density. Their model suggested that some tornadoes go unreported and that the size of the adjustment varies across regions. It does not supply a correction factor for Oklahoma or establish that any particular town missed an event. Use the study to ask who was available to observe and report. Before ranking towns by the dots on a map, compare the reporting channels available in each place and seek a second source where coverage looks sparse.
 
