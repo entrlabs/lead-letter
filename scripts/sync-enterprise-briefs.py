@@ -1,4 +1,4 @@
-"""Mirror the public RSS collection and full issue articles, atomically."""
+"""Mirror The Enterprise Weekly RSS collection and full issue articles, atomically."""
 import argparse
 import hashlib
 import json
@@ -12,7 +12,7 @@ from xml.etree import ElementTree
 
 from bs4 import BeautifulSoup, Comment, NavigableString
 
-BASE = "https://entr.cc/enterprise/briefs/"
+BASE = "https://entr.cc/enterprise/weekly/"
 ISSUE_URL = re.compile(re.escape(BASE) + r"([a-z0-9]+(?:-[a-z0-9]+)*)/")
 OUTPUT = Path(__file__).resolve().parents[1] / "public/enterprise-briefs/issues.json"
 PROSE_TAGS = set("p strong em b i br ol ul li a h2 h3 h4 blockquote sup sub span table thead tbody th tr td code".split())

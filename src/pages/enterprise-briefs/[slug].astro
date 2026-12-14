@@ -10,10 +10,10 @@ export function getStaticPaths() {
 }
 const { brief, previous, next } = Astro.props;
 ---
-<BaseLayout title={`${brief.title} | Enterprise Briefs`} description={brief.description} type="article" publishedTime={new Date(brief.date)} canonicalPath={brief.url}>
+<BaseLayout title={`${brief.title} | The Enterprise Weekly`} description={brief.description} type="article" publishedTime={new Date(brief.date)} canonicalPath={brief.url}>
   <article class="eb-reader">
     <header>
-      <a class="eb-back" href={archivePath}>← Enterprise Briefs</a>
+      <a class="eb-back" href={archivePath}>← The Enterprise Weekly</a>
       <p class="eb-meta">{issueLabel(brief)} <span>·</span> <time datetime={brief.date}>{briefDate(brief)}</time></p>
       <h1>{brief.title}</h1>
       <p class="eb-dek">{brief.description}</p>
@@ -30,10 +30,10 @@ const { brief, previous, next } = Astro.props;
     <section class="eb-prose"><h2>What moved</h2><Fragment set:html={brief.body} /></section>
     <section class="eb-action"><h2>One thing you can do</h2><Fragment set:html={brief.action} /></section>
     <section class="eb-sources"><h2>Sources</h2><Fragment set:html={brief.sources} /></section>
-    <footer class="eb-credit"><Fragment set:html={brief.signature} /><a href={brief.url}>Originally published by The Enterprise</a></footer>
-    <nav class="eb-pagination" aria-label="More Enterprise Briefs">
+    <footer class="eb-credit"><Fragment set:html={brief.signature} /><a href={brief.url}>Read the original in The Enterprise Weekly</a></footer>
+    <nav class="eb-pagination" aria-label="More issues of The Enterprise Weekly">
       {previous && <a href={briefPath(previous)}>← {issueLabel(previous)}</a>}
-      <a href={archivePath}>All Enterprise Briefs</a>
+      <a href={archivePath}>All issues</a>
       {next && <a href={briefPath(next)}>{issueLabel(next)} →</a>}
     </nav>
   </article>
