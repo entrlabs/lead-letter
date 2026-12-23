@@ -1,6 +1,25 @@
 {
-  "feedHash": "fecc281b833d267d484d2958e043ee9f1807e5a32d6d368883f3279784330422",
+  "feedHash": "085e7328e2a1b0590c338f5d33fbec2b160ad20682587a58bf7f6f6ab5d6765a",
   "issues": [
+    {
+      "slug": "007-us-research-spending",
+      "url": "https://entr.cc/enterprise/weekly/007-us-research-spending/",
+      "issue": "No. 007",
+      "sample": false,
+      "date": "2026-12-21",
+      "title": "U.S. research and development spending reached an estimated $993 billion",
+      "description": "The national total includes work done by businesses, universities and government labs. To understand a claim about public spending, start by finding out who paid for the work.",
+      "number": "$993B",
+      "label": "in estimated U.S. research and development performed in 2024",
+      "numberSource": "<a href=\"https://ncses.nsf.gov/pubs/nsf26314\">Source: National Center for Science and Engineering Statistics ↗</a>",
+      "chartTitle": "Research and development performed in the U.S., 2023 and 2024 ($ billions)",
+      "chart": "<svg viewBox=\"0 0 640 300\" role=\"img\" aria-labelledby=\"chart-title\"><title id=\"chart-title\">Research and development performed in the U.S., 2023 and 2024 ($ billions): 2023 $937B, 2024 $993B</title><line x1=\"18\" x2=\"622\" y1=\"266\" y2=\"266\" class=\"ax\"></line><line x1=\"18\" x2=\"622\" y1=\"208\" y2=\"208\" class=\"gr\"></line><line x1=\"18\" x2=\"622\" y1=\"150\" y2=\"150\" class=\"gr\"></line><line x1=\"18\" x2=\"622\" y1=\"92\" y2=\"92\" class=\"gr\"></line><rect x=\"124\" y=\"70.53891526399082\" width=\"90\" height=\"195.46108473600918\" class=\"\"></rect><text x=\"169\" y=\"60.538915263990816\" class=\"v\">$937B</text><text x=\"169\" y=\"290\" class=\"l\">2023</text><rect x=\"426\" y=\"58.85714285714286\" width=\"90\" height=\"207.14285714285714\" class=\"hi\"></rect><text x=\"471\" y=\"48.85714285714286\" class=\"hi v\">$993B</text><text x=\"471\" y=\"290\" class=\"l\">2024</text></svg>",
+      "chartNote": "<p><span>Current dollars. Some 2023 data were preliminary. The 2024 estimate included projections from organizations performing the work. Both figures could be revised. </span><a href=\"https://ncses.nsf.gov/pubs/nsf26314\">Source: National Center for Science and Engineering Statistics ↗</a></p>",
+      "body": "<p>If a federal agency pays a university to test a new material, whose research spending is it? A person looking through the university’s accounts might find the project there. Someone reading the federal budget might recognize it there, too.</p>\n<p>The National Center for Science and Engineering Statistics gives those readers two ways to follow the same work. One identifies the organization performing the research. The other identifies who supplied the funds. Adding the two views together would count the same project twice.</p>\n<p>In its February 2026 report, the center put research and experimental development performed in the United States at <strong>$937 billion in 2023</strong>. It estimated <strong>$993 billion for 2024</strong>, drawing in part on what organizations expected to spend. Both figures are in the dollars of their respective years. A comparison of purchasing power would also have to account for inflation.</p>\n<h2>Why it matters</h2>\n<p>Suppose a speaker at a budget hearing describes the entire national total as a commitment by taxpayers. You can check that claim by finding the funding breakdown. The national figure includes work financed by businesses as well as by government and other sources.</p>\n<p>The distinction matters locally, too. A public university presenting a new research project can tell residents what it expects to spend. To understand the request before a funding body, a resident also needs to know how much comes from existing grants and what additional amount the university is seeking.</p>\n<p>The next time a large research figure appears in a public budget discussion, look for a line naming the source of the money. That line can tell you which decision is actually on the table.</p>",
+      "action": "<h2>Trace the funding source</h2><p>In Figure 2, choose a funding source. Write one sentence about how its contribution changed in a given year. Check the units and make sure your sentence describes the change for that year.</p><a href=\"https://ncses.nsf.gov/pubs/nsf26314\">Read the figures </a>",
+      "sources": "<ol><li><a href=\"https://ncses.nsf.gov/pubs/nsf26314\">U.S. R&amp;D Totaled $937 Billion in 2023; Estimate for 2024 Indicates Further Increase to $993 Billion</a><span>National Center for Science and Engineering Statistics, U.S. National Science Foundation · February 27, 2026</span></li></ol><p>Found an error? <a href=\"https://entr.cc/enterprise/involved.html?type=Factual%20correction#contact\">Report it</a>. We post corrections on this page.</p>",
+      "signature": "<p>– <a href=\"https://josephiesue.com/links\">Joseph E. Iesue</a><br><a href=\"https://www.linkedin.com/in/josephiesue\">LinkedIn</a> · <a href=\"https://x.com/josephiesue\">X</a> · <a href=\"https://www.threads.com/@josephiesue\">Threads</a></p>"
+    },
     {
       "slug": "006-civics-proficiency",
       "url": "https://entr.cc/enterprise/weekly/006-civics-proficiency/",
