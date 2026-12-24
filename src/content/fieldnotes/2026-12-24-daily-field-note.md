@@ -1,17 +1,15 @@
 ---
 type: field-note
-status: ready-for-validation
 title: "Design the Test Before Scaling the Tool"
+description: "Set a comparison, delivery milestone, and decision boundary before scaling a new tool or program."
 date: 2026-12-24
 author: Joseph E. Iesue
-created: 2026-12-24
-modified: 2026-12-24
+publication: "EntrLabs - The Lead Letter"
+sourceBrief: "2026-12-24 - Daily Business Intelligence Brief"
+featured: true
+tags: [business, education, leadership]
 ---
 # 2026-12-24 - Daily Field Note
-
-> [!info] Date links
-> **Created:** [[2026-12-24]]  
-> **Last updated:** [[2026-12-24]]
 
 > [!quote] Field Note
 > New capability becomes useful when its test, milestone, and boundary are visible.
@@ -52,7 +50,7 @@ Write the comparator before you spend more. Name the milestone that proves capac
 
 **Paper:** Cheng Haibao, Bih Ni Lee, and Nurulasyikin Binti Hassan, [*Digital Leadership and Organizational Learning for Sustainable Teaching Innovation in Higher Education*](https://doi.org/10.3390/su18168117). *Sustainability*, 2026.
 
-The paper reports a survey-based path model involving 300 university faculty and teaching-related personnel. Its reported relationships connect digital leadership, organizational learning, faculty development, and sustainable teaching innovation. Use the study as a prompt to ask whether a new tool has the reflection, feedback, knowledge-sharing, and professional-development routines needed for adoption. The evidence is useful for framing an organizational learning test, but the available excerpts and abstract do not establish causation across all institutions or show that the model transfers to every setting. Access/read depth: open-access publisher record, abstract, and targeted full-text excerpts.
+Based on the abstract and targeted full-text excerpts, the paper reports a survey-based path model involving 300 university faculty and teaching-related personnel. Its reported relationships connect digital leadership, organizational learning, faculty development, and sustainable teaching innovation. Use the study as a prompt to ask whether a new tool has the reflection, feedback, knowledge-sharing, and professional-development routines needed for adoption. The evidence is useful for framing an organizational learning test, but the available excerpts and abstract do not establish causation across all institutions or show that the model transfers to every setting. Access/read depth: open-access publisher record, abstract, and targeted full-text excerpts.
 
 ## Useful Copy
 
