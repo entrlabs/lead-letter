@@ -1,6 +1,25 @@
 {
-  "feedHash": "085e7328e2a1b0590c338f5d33fbec2b160ad20682587a58bf7f6f6ab5d6765a",
+  "feedHash": "507ca4eb15cda9bf2b1c5907f7b6cc0d091ae13daed9e1e697a422e1b5f24bb9",
   "issues": [
+    {
+      "slug": "008-modernization-plans",
+      "url": "https://entr.cc/enterprise/weekly/008-modernization-plans/",
+      "issue": "No. 008",
+      "sample": false,
+      "date": "2026-12-28",
+      "title": "Eight of 11 federal systems lacked complete modernization plans",
+      "description": "An agency can set a launch date and still leave a question unanswered. What happens to the old service once its replacement opens to the public?",
+      "number": "8 of 11",
+      "label": "critical legacy systems lacked fully documented modernization plans in GAO’s 2025 review",
+      "numberSource": "<a href=\"https://www.gao.gov/products/gao-25-107795\">Source: U.S. Government Accountability Office ↗</a>",
+      "chartTitle": "Plans for the 11 legacy systems GAO selected in 2025 (systems)",
+      "chart": "<svg viewBox=\"0 0 640 300\" role=\"img\" aria-labelledby=\"chart-title\"><title id=\"chart-title\">Plans for the 11 legacy systems GAO selected in 2025 (systems): Complete 3, Gaps 8</title><line x1=\"18\" x2=\"622\" y1=\"266\" y2=\"266\" class=\"ax\"></line><line x1=\"18\" x2=\"622\" y1=\"208\" y2=\"208\" class=\"gr\"></line><line x1=\"18\" x2=\"622\" y1=\"150\" y2=\"150\" class=\"gr\"></line><line x1=\"18\" x2=\"622\" y1=\"92\" y2=\"92\" class=\"gr\"></line><rect x=\"124\" y=\"188.32142857142858\" width=\"90\" height=\"77.67857142857142\" class=\"\"></rect><text x=\"169\" y=\"178.32142857142858\" class=\"v\">3</text><text x=\"169\" y=\"290\" class=\"l\">Complete</text><rect x=\"426\" y=\"58.85714285714286\" width=\"90\" height=\"207.14285714285714\" class=\"hi\"></rect><text x=\"471\" y=\"48.85714285714286\" class=\"hi v\">8</text><text x=\"471\" y=\"290\" class=\"l\">Gaps</text></svg>",
+      "chartNote": "<p><span>Of the eight systems with gaps, six had partial plans and two had none. GAO selected systems most in need of modernization. The review did not measure how the upgrades turned out. </span><a href=\"https://files.gao.gov/reports/GAO-25-107795/index.html\">Source: U.S. Government Accountability Office ↗</a></p>",
+      "body": "<p>Imagine filing an application on a government website the evening before a new service opens. Your confirmation number belongs to the old system. Where will you check on the application tomorrow?</p>\n<p>When the Government Accountability Office (GAO) examined plans to replace aging technology, it looked for an explanation of what each agency would do with the old system. It also looked for milestones and a description of the work involved in making the change.</p>\n<p>In its July 2025 report, GAO examined the plans for <strong>11 systems</strong> it identified as most in need of modernization. Three plans covered all three elements. Six covered some of them. For the remaining two systems, the agencies had no modernization plan. Together, <strong>eight systems</strong> lacked a plan that covered everything GAO looked for.</p>\n<h2>Why it matters</h2>\n<p>These systems came from a group GAO selected for closer attention. The results cannot tell us how common incomplete plans are across the entire federal government. They also describe the documentation available during the review. Agencies may have changed their plans since then.</p>\n<p>A launch date is useful to the team building a service. A resident with an open application needs a different piece of information. Will the new service recognize the old confirmation number? If it won’t, who can retrieve the record?</p>\n<p>The agency managing the transition can explain how it intends to handle unfinished business. Reading a plan from the point of view of someone halfway through an application can reveal a question that a list of milestones leaves open.</p>",
+      "action": "<h2>Check a service transition</h2><p>Start with Table 2. Pick a row where the agency left out an element. Write one question a person who relies on that service would want the agency to answer before the switch.</p><a href=\"https://files.gao.gov/reports/GAO-25-107795/index.html\">Open the report </a>",
+      "sources": "<ol><li><a href=\"https://files.gao.gov/reports/GAO-25-107795/index.html\">Information Technology: Agencies Need to Plan for Modernizing Critical Decades-Old Legacy Systems</a><span>U.S. Government Accountability Office · July 17, 2025</span></li><li><a href=\"https://www.gao.gov/products/gao-25-107795\">Information Technology: Agencies Need to Plan for Modernizing Critical Decades-Old Legacy Systems (summary)</a><span>U.S. Government Accountability Office · July 17, 2025</span></li></ol><p>Found an error? <a href=\"https://entr.cc/enterprise/involved.html?type=Factual%20correction#contact\">Report it</a>. We post corrections on this page.</p>",
+      "signature": "<p>– <a href=\"https://josephiesue.com/links\">Joseph E. Iesue</a><br><a href=\"https://www.linkedin.com/in/josephiesue\">LinkedIn</a> · <a href=\"https://x.com/josephiesue\">X</a> · <a href=\"https://www.threads.com/@josephiesue\">Threads</a></p>"
+    },
     {
       "slug": "007-us-research-spending",
       "url": "https://entr.cc/enterprise/weekly/007-us-research-spending/",
